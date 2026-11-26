@@ -1,0 +1,16 @@
+{
+  "name": "pathfinder",
+  "type": "module",
+  "description": "Núcleo A*/Dijkstra de la demo Pathfinder (Rust → WASM)",
+  "version": "1.0.0",
+  "files": [
+    "pathfinder_bg.wasm",
+    "pathfinder.js",
+    "pathfinder.d.ts"
+  ],
+  "main": "pathfinder.js",
+  "types": "pathfinder.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
